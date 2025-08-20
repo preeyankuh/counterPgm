@@ -1,0 +1,29 @@
+h1 {
+  text-align: center;
+  font-size: xxx-large;
+}
+
+#countLabel {
+  display: block;
+  text-align: center;
+  font-size: 5em;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+#btnContainer {
+  text-align: center;
+}
+
+.buttons {
+  padding: 10px 20px;
+  font-size: 1.5em;
+  color: white;
+  background-color: rosybrown;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.25s;
+}
+
+.buttons:hover {
+  background-color: rgba(188, 143, 143, 0.844);
+}
